@@ -1,1 +1,6 @@
-
+[theme]
+primaryColor = "#2ecc71"          # Verde esmeralda para os botões e destaques
+backgroundColor = "#0f172a"      # Fundo Dark Slate (super moderno, economiza bateria no mercado)
+secondaryBackgroundColor = "#1e293b" # Cor dos cards e inputs
+textColor = "#f8fafc"            # Texto branco/cinza claro elegante
+font = "sans serif"
